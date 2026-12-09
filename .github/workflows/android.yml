@@ -1,0 +1,63 @@
+name: Compilar APK
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.7"
+
+      - name: Preparar la clave de firma
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > android/release.jks
+            echo "Se usa tu clave de firma: las actualizaciones se instalan encima de la app anterior."
+          else
+            keytool -genkeypair -keystore android/release.jks -alias contador -keyalg RSA -keysize 2048 -validity 10000 -storepass contador123 -keypass contador123 -dname "CN=Contador de sesiones"
+            echo "Sin clave propia: se usa una clave temporal (hay que desinstalar la app anterior)."
+          fi
+
+      - name: Compilar
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: gradle -p android assembleRelease --no-daemon
+
+      - name: Reunir los APK
+        run: |
+          mkdir -p salida
+          cp android/app/build/outputs/apk/smartfit/release/*.apk salida/Contador-SmartFit.apk
+          cp android/app/build/outputs/apk/bioritmo/release/*.apk salida/Contador-BioRitmo.apk
+          ls -l salida
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk-contador
+          path: salida/*.apk
+
+      - name: Publicar en Releases (solo al subir una etiqueta v*)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: salida/*.apk

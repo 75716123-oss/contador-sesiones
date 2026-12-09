@@ -1,6 +1,87 @@
-Copyright (c) 2026 Flavio Saavedra. Todos los derechos reservados.
+LICENCIA DE USO
+Contador de sesiones para entrenadores
+Versión 1.6
 
-Se permite usar la aplicación publicada tal como está, para uso personal o profesional propio.
-No se permite copiar, modificar, redistribuir ni vender este código o sus resultados sin autorización escrita del titular.
+Copyright © 2026 Flavio Saavedra. Todos los derechos reservados.
 
-(Este texto es una plantilla; cámbialo por la licencia que decidas. No es asesoría legal.)
+
+1. DEFINICIONES
+
+"Software": el código fuente, la aplicación web, los paquetes de instalación para Android (APK), los textos, diseños, gráficos, frases, plantillas y demás materiales contenidos en este repositorio.
+
+"Titular": Flavio Saavedra.
+
+"Usuario": toda persona que utiliza el Software.
+
+
+2. LICENCIA DE USO
+
+El Titular concede al Usuario una licencia personal, gratuita, no exclusiva, intransferible y revocable para ejecutar y utilizar el Software tal como se publica, con fines personales o profesionales propios; por ejemplo, llevar el control de las sesiones de sus propios clientes de entrenamiento.
+
+
+3. RESTRICCIONES
+
+Salvo autorización previa y por escrito del Titular, el Usuario no podrá:
+
+a) copiar, modificar, adaptar, traducir ni crear obras derivadas del Software;
+b) redistribuir, publicar, sublicenciar, alquilar, prestar ni vender el Software, total o parcialmente, ni ofrecerlo como servicio a terceros;
+c) descompilar ni realizar ingeniería inversa del Software, salvo en la medida en que la ley lo permita expresamente;
+d) retirar o alterar los avisos de derechos de autor, de marca o de licencia;
+e) utilizar el Software con fines ilícitos o que vulneren derechos de terceros.
+
+
+4. PROPIEDAD INTELECTUAL
+
+El Software y todos sus elementos son propiedad del Titular y están protegidos por las normas de derechos de autor aplicables. Esta licencia no transfiere ningún derecho de propiedad. Los derechos que no se conceden expresamente quedan reservados.
+
+
+5. PLATAFORMA DE ALOJAMIENTO
+
+Este repositorio se publica en GitHub. Los términos de servicio de esa plataforma permiten ver y bifurcar (fork) el repositorio dentro de GitHub. Ello no otorga ningún otro derecho sobre el Software.
+
+
+6. COMPONENTES DE TERCEROS
+
+La tipografía Poppins se incluye bajo la licencia SIL Open Font License 1.1 (https://openfontlicense.org). Sus titulares conservan sus propios derechos y condiciones. Consulte el archivo THIRD_PARTY.md.
+
+
+7. MARCAS Y AFILIACIÓN
+
+Este Software es independiente. No está afiliado, patrocinado ni respaldado por Smart Fit, BioRitmo ni Grupo SmartFit. Los nombres y marcas mencionados pertenecen a sus respectivos titulares y se utilizan únicamente para identificar el entorno de trabajo del entrenador.
+
+
+8. PRIVACIDAD Y DATOS
+
+El Software almacena los datos únicamente en el dispositivo del Usuario (almacenamiento local del navegador o de la aplicación). El Titular no recopila, transmite ni tiene acceso a esos datos.
+
+El Usuario es el único responsable de los datos personales y de salud de sus clientes, de obtener su consentimiento y de cumplir la normativa aplicable de protección de datos personales (en Perú, la Ley N.º 29733 y su reglamento).
+
+
+9. AVISO SOBRE SALUD
+
+Las estimaciones, cálculos y contenidos del Software (incluidos IMC, tasa metabólica basal, macronutrientes, zonas de frecuencia cardíaca, porcentaje de grasa y probabilidades) son orientativos. No constituyen diagnóstico, prescripción ni asesoría médica o nutricional, y no sustituyen la evaluación de un profesional de la salud.
+
+
+10. EXCLUSIÓN DE GARANTÍAS
+
+EL SOFTWARE SE ENTREGA "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O IMPLÍCITA, INCLUIDAS, SIN LIMITACIÓN, LAS GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN PARTICULAR, EXACTITUD Y AUSENCIA DE ERRORES.
+
+
+11. LIMITACIÓN DE RESPONSABILIDAD
+
+EN LA MEDIDA MÁXIMA PERMITIDA POR LA LEY, EL TITULAR NO SERÁ RESPONSABLE POR DAÑOS DIRECTOS, INDIRECTOS, INCIDENTALES O CONSECUENTES, NI POR LA PÉRDIDA DE DATOS, DERIVADOS DEL USO O DE LA IMPOSIBILIDAD DE USO DEL SOFTWARE. SE RECOMIENDA AL USUARIO RESPALDAR SU INFORMACIÓN.
+
+
+12. VIGENCIA Y TERMINACIÓN
+
+Esta licencia rige mientras el Usuario cumpla sus términos y puede ser revocada por el Titular en cualquier momento. Al terminar la licencia, el Usuario deberá dejar de utilizar el Software.
+
+
+13. LEY APLICABLE
+
+Esta licencia se rige por las leyes de la República del Perú. Cualquier controversia se someterá a los jueces y tribunales competentes de Lima, Perú.
+
+
+14. AUTORIZACIONES Y CONTACTO
+
+Para solicitar autorización de uso, modificación, distribución o uso comercial, comuníquese con el Titular a través de su perfil de GitHub: https://github.com/75716123-oss

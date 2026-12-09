@@ -1,0 +1,13 @@
+# nunca subas claves de firma ni archivos privados
+*.jks
+*.keystore
+*.idsig
+.DS_Store
+node_modules/
+
+# Android
+*.jks
+android/.gradle/
+android/app/build/
+android/build/
+local.properties
